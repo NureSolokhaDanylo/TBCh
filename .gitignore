@@ -1,0 +1,16 @@
+.env
+decisions.tsv
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*.xlsx
+data/*.db
+data/*_tampered.json
+*.pkl

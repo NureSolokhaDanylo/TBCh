@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-03T15:00:00.000Z" agent="Antigravity" version="26.0.0" type="device">
+  <diagram id="fsm_lr2" name="Offer FSM LR2">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="s_none" value="&lt;b&gt;None (0)&lt;/b&gt;&#xa;Початковий стан" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F3F4;strokeColor=#5F6368;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="170" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_issued" value="&lt;b&gt;Issued (1)&lt;/b&gt;&#xa;churnScoreBps &amp;gt;= 5000&#xa;modelVersion + inputDataHash" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="230" width="230" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_claimed" value="&lt;b&gt;Claimed (2)&lt;/b&gt;&#xa;Бонус LPT нараховано" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#137333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="780" y="90" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_expired" value="&lt;b&gt;Expired (3)&lt;/b&gt;&#xa;Дедлайн минув" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE8E6;strokeColor=#C5221F;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="780" y="240" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="s_cancelled" value="&lt;b&gt;Cancelled (4)&lt;/b&gt;&#xa;Відкликано адміністратором" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#1A73E8;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="780" y="390" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="issueOffer() [onlyOracle]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#E65100;strokeWidth=2;" edge="1" parent="1" source="s_none" target="s_issued">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="claimOffer() [t &amp;lt;= expiresAt]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#137333;strokeWidth=2;" edge="1" parent="1" source="s_issued" target="s_claimed">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="expireOffer() [t &amp;gt; expiresAt]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#C5221F;strokeWidth=2;" edge="1" parent="1" source="s_issued" target="s_expired">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="cancelOffer() [onlyOwner]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#1A73E8;strokeWidth=2;" edge="1" parent="1" source="s_issued" target="s_cancelled">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

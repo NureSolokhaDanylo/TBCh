@@ -1,0 +1,78 @@
+{
+  "deployments": {
+    "LoyaltyToken": 2632266,
+    "PartnerRegistry_Baseline": 2289157,
+    "PartnerRegistry_Optimized": 3077856,
+    "PersonalOffers_Baseline": 2079185,
+    "PersonalOffers_Optimized": 3731487
+  },
+  "functions": {
+    "setRegistryAddress": 48521,
+    "setOffersAddress": 48565,
+    "registerPartner": 74476,
+    "deactivatePartner": 31414,
+    "reactivatePartner": 31372,
+    "rewardCustomer": 95901,
+    "recordSnapshot": 144941,
+    "issueOffer": 127993,
+    "claimOffer": 62692,
+    "expireOffer": 32158,
+    "cancelOffer": 31897,
+    "redeemPoints": 86872,
+    "settleDebt": 33493,
+    "burnExpired": 43013,
+    "setOracleAddress": 31365,
+    "registerModelVersion": 53084,
+    "pause": 28372,
+    "unpause": 28414
+  },
+  "comparison": [
+    {
+      "operation": "issueOffer (Struct Packing + bytes32)",
+      "baseline": 283133,
+      "optimized": 127993,
+      "saved": 155140,
+      "savedPct": 54.79
+    },
+    {
+      "operation": "registerPartner (Partner Slot Packing)",
+      "baseline": 99977,
+      "optimized": 74476,
+      "saved": 25501,
+      "savedPct": 25.51
+    },
+    {
+      "operation": "rewardCustomer (Immutable + Packed)",
+      "baseline": 117946,
+      "optimized": 95901,
+      "saved": 22045,
+      "savedPct": 18.69
+    },
+    {
+      "operation": "redeemPoints (Immutable + Unchecked)",
+      "baseline": 106811,
+      "optimized": 86872,
+      "saved": 19939,
+      "savedPct": 18.67
+    },
+    {
+      "operation": "claimOffer (Packed Status + Immutable)",
+      "baseline": 69932,
+      "optimized": 62692,
+      "saved": 7240,
+      "savedPct": 10.35
+    },
+    {
+      "operation": "settleDebt (Unchecked Math)",
+      "baseline": 33232,
+      "optimized": 33493,
+      "saved": -261,
+      "savedPct": -0.79
+    }
+  ],
+  "warmFollowUp": {
+    "rewardCustomerWarm": 61701,
+    "issueOfferWarm": 110893
+  },
+  "scenarioTotalGas": 406951
+}

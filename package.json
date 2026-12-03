@@ -1,0 +1,32 @@
+{
+  "name": "loyaltychurndapp",
+  "version": "1.0.0",
+  "description": "Coalition Loyalty Program with Churn Prediction - Blockchain Part (LR2)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "slither": "python -m slither . --filter-paths \"node_modules|contracts/baseline\" --compile-force-framework hardhat",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "seed:local": "hardhat run scripts/seed.js --network localhost",
+    "seed:sepolia": "hardhat run scripts/seed.js --network sepolia",
+    "oracle:local": "hardhat run scripts/oracleStub.js --network localhost",
+    "oracle:sepolia": "hardhat run scripts/oracleStub.js --network sepolia",
+    "verify-integrity:local": "hardhat run scripts/verifyIntegrity.js --network localhost",
+    "verify-integrity:sepolia": "hardhat run scripts/verifyIntegrity.js --network sepolia",
+    "scenario:local": "hardhat run scripts/runScenario.js --network localhost",
+    "scenario:sepolia": "hardhat run scripts/runScenario.js --network sepolia",
+    "demo:inprocess": "hardhat run scripts/runScenario.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.19"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}

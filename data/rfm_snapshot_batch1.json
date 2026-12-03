@@ -1,0 +1,64 @@
+{
+  "batch_id": 1,
+  "customers": [
+    {
+      "churn_score_bps": 9500,
+      "cluster_id": 3,
+      "customer_id": "12346",
+      "frequency": 12,
+      "input_data_hash": "0xec6b1eeea1c943d68d13067e2d7f4cb9b2a0682c026b04b2d50f46b1d252f0f3",
+      "is_churn_risk": 1,
+      "monetary": 77556.46,
+      "recency": 325,
+      "wallet_address": "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+    },
+    {
+      "churn_score_bps": 9500,
+      "cluster_id": 3,
+      "customer_id": "12350",
+      "frequency": 1,
+      "input_data_hash": "0xd0af691215cce61d60d4ea422f1560ad102f60a7059c8e25743f08fc16d0a791",
+      "is_churn_risk": 1,
+      "monetary": 334.4,
+      "recency": 309,
+      "wallet_address": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+    },
+    {
+      "churn_score_bps": 9500,
+      "cluster_id": 3,
+      "customer_id": "12351",
+      "frequency": 1,
+      "input_data_hash": "0x0050ede81532cf13fdd62f6264db53e7f8126ced8b6a487dc749598dff31d817",
+      "is_churn_risk": 1,
+      "monetary": 300.93,
+      "recency": 374,
+      "wallet_address": "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc"
+    },
+    {
+      "churn_score_bps": 1540,
+      "cluster_id": 0,
+      "customer_id": "12347",
+      "frequency": 8,
+      "input_data_hash": "0xe5e91f6b4405c686254d29b3ea1fac06b309bd37160057cc5ad88b276a8a43ff",
+      "is_churn_risk": 0,
+      "monetary": 5633.32,
+      "recency": 1,
+      "wallet_address": "0x976EA74026E726554dB657fA54763abd0C3a0aa9"
+    },
+    {
+      "churn_score_bps": 1180,
+      "cluster_id": 0,
+      "customer_id": "12362",
+      "frequency": 11,
+      "input_data_hash": "0xf132b63ad5ebc17753646866ed3f98ee62c9cbd2e1be0fd875ddbed27190c1cf",
+      "is_churn_risk": 0,
+      "monetary": 5356.23,
+      "recency": 2,
+      "wallet_address": "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955"
+    }
+  ],
+  "raw_transaction_rows": 250,
+  "record_count": 5,
+  "schema_version": "rfm-snapshot-v1",
+  "source": "UCI Online Retail II (SQLite off-chain)"
+}

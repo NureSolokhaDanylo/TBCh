@@ -1,0 +1,25 @@
+
+> loyaltychurndapp@1.0.0 slither
+> python -m slither . --filter-paths "node_modules|contracts/baseline" --compile-force-framework hardhat
+
+'npx hardhat clean' running (wd: D:\MyDir\уроки\ТБЧ\лб2)
+'npx hardhat clean --global' running (wd: D:\MyDir\уроки\ТБЧ\лб2)
+'npx hardhat compile --force' running (wd: D:\MyDir\уроки\ТБЧ\лб2)
+INFO:Detectors:
+Detector: incorrect-equality
+PersonalOffers.getActiveOffer(address) (contracts/PersonalOffers.sol#346-353) uses a dangerous strict equality:
+	- isActive = (offer.status == OfferStatus.Issued && block.timestamp <= offer.expiresAt) (contracts/PersonalOffers.sol#352)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: timestamp
+PersonalOffers.claimOffer(address) (contracts/PersonalOffers.sol#279-298) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > offer.expiresAt (contracts/PersonalOffers.sol#288)
+PersonalOffers.expireOffer(address) (contracts/PersonalOffers.sol#304-315) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp <= offer.expiresAt (contracts/PersonalOffers.sol#309)
+PersonalOffers.getActiveOffer(address) (contracts/PersonalOffers.sol#346-353) uses timestamp for comparisons
+	Dangerous comparisons:
+	- isActive = (offer.status == OfferStatus.Issued && block.timestamp <= offer.expiresAt) (contracts/PersonalOffers.sol#352)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Slither:. analyzed (18 contracts with 102 detectors), 4 result(s) found
