@@ -1,17 +1,17 @@
 {
   "network": {
-    "name": "hardhat",
-    "chainId": 31337
+    "name": "sepolia",
+    "chainId": 11155111
   },
   "contracts": {
-    "LoyaltyToken": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
-    "PartnerRegistry": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
-    "PersonalOffers": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    "LoyaltyToken": "0x6427A343B7594051c1FD1cb7CdD7FD681e413C89",
+    "PartnerRegistry": "0x1fABB0696572E15d4670d444f5aE0110007501ff",
+    "PersonalOffers": "0x8813da24AA27e4f8Be24cB8e0F08c5a5F395F253"
   },
   "roles": {
-    "admin": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
-    "oracle": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+    "admin": "0xA988cd495598298056860c12a719347Bd0b78814",
+    "oracle": "0xA988cd495598298056860c12a719347Bd0b78814"
   },
   "modelVersion": "0x6b36414cb22eae62765b13a4390f5d5cf4c51490898671777f9d1e8fae186768",
-  "deployedAt": "2026-12-03T15:27:43.284Z"
+  "deployedAt": "2026-12-03T15:42:13.964Z"
 }

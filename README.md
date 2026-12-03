@@ -104,6 +104,6 @@ Verify source code on Blockscout or Etherscan using the exact commands printed b
 
 | Contract | Sepolia Address | Explorer Link |
 |---|---|---|
-| `LoyaltyToken` | `[INSERT_AFTER_DEPLOY]` | `https://eth-sepolia.blockscout.com/address/[INSERT_AFTER_DEPLOY]` |
-| `PartnerRegistry` | `[INSERT_AFTER_DEPLOY]` | `https://eth-sepolia.blockscout.com/address/[INSERT_AFTER_DEPLOY]` |
-| `PersonalOffers` | `[INSERT_AFTER_DEPLOY]` | `https://eth-sepolia.blockscout.com/address/[INSERT_AFTER_DEPLOY]` |
+| `LoyaltyToken` | `0x6427A343B7594051c1FD1cb7CdD7FD681e413C89` | `https://eth-sepolia.blockscout.com/address/0x6427A343B7594051c1FD1cb7CdD7FD681e413C89` |
+| `PartnerRegistry` | `0x1fABB0696572E15d4670d444f5aE0110007501ff` | `https://eth-sepolia.blockscout.com/address/0x1fABB0696572E15d4670d444f5aE0110007501ff` |
+| `PersonalOffers` | `0x8813da24AA27e4f8Be24cB8e0F08c5a5F395F253` | `https://eth-sepolia.blockscout.com/address/0x8813da24AA27e4f8Be24cB8e0F08c5a5F395F253` |
